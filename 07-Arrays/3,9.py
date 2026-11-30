@@ -1,14 +1,20 @@
 
+
+
 def compare(array1, array2):
     if array1 == array2:
-        result = True 
-    result =False
-    if compare == True:
-        comparison = "arrays are the same"
-    if compare == False:
-        comparison = "arrays are not the same"
-    print(compare(["water","book","sky"],["water","book","sky"]))
-    print("Array1:", *array1)
-    print("Array2:", *array2)
-    print("Comparison:", comparison)
-print(compare["water","book","sky"],["water","book","sky"])
+        return True
+    else:
+        return False
+
+arr1 = ["water", "book", "sky"]
+arr2 = ["water", "book", "sky"]
+
+if compare(arr1, arr2) == True:
+    comparison = "arrays are the same"
+else:
+    comparison = "arrays are different"
+
+print("Array1:", *arr1)
+print("Array2:", *arr2)
+print("Comparison:", comparison)
