@@ -4,7 +4,7 @@
 
 # file names
 employees_file = 'it_company.csv'
-position_file = 'software_engineer.txt'
+position_file = 'software123_engineer.txt'
 
 # Position
 job_title = 'Software Engineer'
