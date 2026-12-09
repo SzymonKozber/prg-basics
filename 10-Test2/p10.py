@@ -13,6 +13,3 @@ def f(array):
   return min_row == min_col
 
 
-if __name__ == "__main__":
-  print(f([[7, 8], [5, 3], [9, 4]]))  # True  (3 jest na [1][1])
-  print(f([[7, 8, 5, 3], [9, 4, 2, 6]]))  # False (2 jest na [1][2])

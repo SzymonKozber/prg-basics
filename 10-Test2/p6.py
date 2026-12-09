@@ -2,7 +2,7 @@ import json
 
 
 def f(years, course, average_grade):
-  with open("j.json", "r", encoding="utf-8") as file:
+  with open("data.json", "r", encoding="utf-8") as file:
     data = json.load(file)
 
   count = 0
@@ -16,5 +16,3 @@ def f(years, course, average_grade):
   return count
 
 
-if __name__ == "__main__":
-  print(f(21, "statistics", 4))

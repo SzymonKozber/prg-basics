@@ -18,10 +18,8 @@ def f(player1,player2):
                 total2 += cards[char]
             if char not in cards:
                     total2 += int(char)
-    if total1 > total2:
+    if total1 >= total2:
         return True
     else:
         return False
     
-print(f("AJ972","AQT72")) 
-print(f("9532","K8"))
