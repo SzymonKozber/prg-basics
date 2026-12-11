@@ -8,3 +8,7 @@ def bubblesort(array):
 print(bubblesort([5,2,1,8,4]))
 print(bubblesort([4,7,5,9,1]))
 print(bubblesort([4,1,7,2,0,6]))
+
+
+
+

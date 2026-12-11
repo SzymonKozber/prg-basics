@@ -11,3 +11,5 @@ def f(first_letter, last_letter):
       count += 1
 
   return count
+
+print(f("w","d"))

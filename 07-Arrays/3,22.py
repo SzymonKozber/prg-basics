@@ -1,7 +1,7 @@
 import random
 
 def rand_elem(array):
-    index = random.randint(0, len(array) - 1)
+    index = random.randint(0, len(array))
     return array[index]
 
 arr = [10, 20, 30, 40, 50]

@@ -4,5 +4,5 @@ result = True
 for i in arr1:
     if i not in arr2:
         result = False
-        break 
+        break
 print(result)

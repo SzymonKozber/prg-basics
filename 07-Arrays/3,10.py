@@ -1,6 +1,5 @@
 arr1 = [4,36,12,28,9,44,5]
 arr2 = [5,1,36]
-i = 0
-for i in arr1:
-    if i not in arr2:
-        print(i)
+for num in arr1:
+    if num not in arr2:
+        print(num)
