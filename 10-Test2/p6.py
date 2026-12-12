@@ -7,12 +7,12 @@ def f(years, course, average_grade):
 
   count = 0
   for student in data:
-    if student["age"] >= years:
-      for item in student["studies"]["courses"]:
-        grades = item["grades"]
-        if item["name"] == course and sum(grades) / len(grades) >= average_grade:
+    if student['age'] >= years:
+      for item in student['studies']['courses']:
+        grades = item['grades']
+        if item['name'] == course and sum(grades)/len(grades) >= average_grade:
           count += 1
+  return count 
 
-  return count
 
 

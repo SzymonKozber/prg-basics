@@ -18,3 +18,4 @@ def f(value):
 if __name__ == "__main__":
   print(f(9200))
   print(f(11640))
+
