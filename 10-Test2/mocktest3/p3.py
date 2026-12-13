@@ -1,9 +1,12 @@
 def f(array2D):
-    for i in range(len(array2D)):
-        for j in range(len(array2D[i])):
-            if array2D[i][j] != array2D[j][i]:
-                return False
-    return True
+    n = len(array2D)
+    for i in range(n):
+        sum_row = 0
+        sum_col = 0
+        for j in range(n):
+            sum_row += array2D[i][j]
+            sum_col += array2D[j][i]
 
-print(f([[1, 2, 3], [2, 5, 6], [3, 6, 9]]))
-print(f([[1, 2], [3, 1]]))
+    if sum_row != sum_col:
+        return False
+    return True 

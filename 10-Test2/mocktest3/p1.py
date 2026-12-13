@@ -1,20 +1,22 @@
-def f(hand1, hand2):
-    points = {
-        "1": 10
+def f(player1, player2):
+    cards = {
+        "A":10,
+        "K":10,
+        "Q":10,
+        "J":10,
+        "T":10
     }
     total1 = 0
     total2 = 0
-    for char in hand1:
-        if char in points:
+    for char in player1:
+        if char in cards:
             total1 += 10
-        if char not in points:
+        else:
             total1 += int(char)
-    for char in hand2:
-        if char in points:
+    for char in player2:
+        if char in cards:
             total2 += 10
-        if char not in points:
+        else:
             total2 += int(char)
-    return total1 >= total2
 
-print(f("123", "654"))
-print(f("234", "11"))
+    return total1 >= total2
