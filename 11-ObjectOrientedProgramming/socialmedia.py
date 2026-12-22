@@ -8,4 +8,17 @@ class SocialMediaProfile:
         print(f"{self.username} added a new post: {content}")
 
     def display_timeline(self):
-        
+        print(f"\nTimeline for {self.username}:")
+        for i, post in enumerate(self.posts, start=1):
+            print(f"{i}. {post}")
+
+# Utworzenie użytkownika 'johndoe'
+user = SocialMediaProfile('johndoe')
+
+# Dodanie postów z polecenia
+user.add_post("Hello, world!")
+user.add_post("Had a great day at the park!")
+user.add_post("What's up, Natalie? How are you?")
+
+# Wyświetlenie nazwy użytkownika i listy postów
+user.display_timeline()
